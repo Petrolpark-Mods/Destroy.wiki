@@ -2,10 +2,10 @@ The Fairly Restrictive Overcumbersome Way to Notate Species, adapted from [SMILE
 * Compare structures, e.g. if a species with the structure `linear:CC(=O)C` is generated from a reaction, it is useful for the Mod to be able to identify this as Acetone.
 * Store structures as NBT
 
-I will attempt to explain , but the best way to understand is probably by checking [the extensive list of examples](https://github.com/petrolpark/Destroy/) I made for Destroy.
+I will attempt to explain , but the best way to understand is probably by checking [the extensive list of examples](https://github.com/petrolpark/Destroy/blob/main/src/main/java/com/petrolpark/destroy/chemistry/index/DestroyMolecules.java) I made for Destroy.
 
 ## Chain Notation
-FROWNS is very similar to SMILES with regards to acylcic compounds - I'm not going to retype what you can perfectly easily find on the Wikipedia page, so go and check that for your starter course on SMILES. Instead I will simply highlight the differences between SMILES and FROWNS.
+FROWNS is very similar to SMILES with regards to acylcic compounds - I'm not going to retype what you can perfectly easily find on [the Wikipedia page](https://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system), so go and check that for your starter course on SMILES. Instead I will simply highlight the differences between SMILES and FROWNS.
 
 FROWNS strings of linear and branched Molecules must be preceeded with the identifier `linear`. Examples of simple Molecules:
 * Methane: `linear:C`
