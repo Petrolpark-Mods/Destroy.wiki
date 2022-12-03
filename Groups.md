@@ -72,10 +72,11 @@ public class CarboxylicAcidGroupFinder {
         super();
     };
 
-    public List<Group> findGroups(Map<Atom, Bond> structure) {
-        List<CarboxylicAcidGroup> groups = new ArrayList<>();
+    @Override
+    public List<? extends Group> findGroups(Map<Atom, Bond> structure) {
+        List<Group> groups = new ArrayList<>();
         for (Atom atom : structure.keySet()) {
-            //do the logic that determines if an Atom is part of your Group
+            //do the logic that determines if an Atom is part of this Group
             groups.add(new CarboxylicAcidGroup(atom, otherAtom1, otherAtom2, otherAtom3);
         };
         return groups;
@@ -89,8 +90,7 @@ To alert Destroy to the fact your Group Finder exists (so it can then use the Gr
 ```java
 public static void register() {
     CarboxylicAcidGroupFinder finder = new CarboxylicAcidGroupFinder();
-}'
+};
 ```
 
-
-
+Destroy will handle the rest automatically.
