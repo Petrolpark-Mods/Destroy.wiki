@@ -65,6 +65,7 @@ You only need one Group Finder (as a single one can handle all your Groups), but
 
 ```java
 public class MyNewGroupFinder extends GroupFinder {
+
     public MyNewGroupFinder() {
         super();
     };
