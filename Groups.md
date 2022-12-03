@@ -14,11 +14,11 @@ However, organic chemistry is modular and so Reactions can be 'generic' - taking
 
 In this example, the first three species are not defined single molecules, but rather entire sets - there are an infinite number of molecules which are carboxylic acids. The way Destroy deals with Reactions like these is by identifying 'Groups' - tantamount to functional groups in chemistry. Carboxylic acids are all Molecules containing the 'Carboxylic Acid Group'.
 
-# Adding A Group
+# Defining A Group
 
 Groups should extend the abstract class `Group`, and include all relevant Atoms as private attributes, with suitable getters, and the only way of setting being in the class declaration. I will use the example of a Carboxylic Acid Group.
 
-```
+```java
 import com.petrolpark.destroy.chemistry.Atom;
 import com.petrolpark.destroy.chemistry.Group;
 
