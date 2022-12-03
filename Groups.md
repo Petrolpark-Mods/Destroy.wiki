@@ -2,6 +2,8 @@ Destroy facilitates third-party add-ons to itself which explore areas of chemist
 
 # Generic Reactions
 
+This whole thing is going to be pretty chemistry-intensive. To understand more about this I recommend such platforms as a college education.
+
 Most Reactions in Destroy are 'hard-coded' - the reactants and products are unambiguous, certain species, for example:
 
 `Methyl Acetate + Carbon Monoxide -> Acetic Anhydride`
@@ -16,25 +18,28 @@ In this example, the first three species are not defined single molecules, but r
 
 # Defining A Group
 
-Groups should extend the abstract class `Group`, and include all relevant Atoms as private attributes, with suitable getters, and the only way of setting being in the class declaration. I will use the example of a Carboxylic Acid Group.
+Groups should extend the abstract class `Group`, and include all relevant Atoms as private attributes, with suitable getters, and the only way of setting being in the initiation. I will use the example of a Carboxylic Acid Group.
 
 ```java
 import com.petrolpark.destroy.chemistry.Atom;
 import com.petrolpark.destroy.chemistry.Group;
 
 public class CarboxlyicAcidGroup extends Group {
+    //all relevant Atoms as private attributes:
     private Atom carbon;
     private Atom carbonylOxygen;
     private Atom alcoholOxygen;
     private Atom proton;
 
     public CarboxlyicAcidGroup(Atom carbon, Atom carbonylOxygen, Atom alcoholOxygen, Atom proton) {
+        //attributes are only set in the initiation:
         this.carbon = carbon;
         this.carbonylOxygen = carbonylOxygen;
         this.alcoholOxygen = alcoholOxygen;
         this.proton = proton;
     };
-
+    
+    //getters for all Atoms:
     public Atom getCarbon() {
         return this.carbon;
     };
