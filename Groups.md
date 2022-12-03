@@ -2,7 +2,7 @@ Destroy facilitates third-party add-ons to itself which explore areas of chemist
 
 # Generic Reactions
 
-This whole thing is going to be pretty chemistry-intensive. To understand more about this I recommend such platforms as a college education.
+This whole thing is going to be pretty chemistry-intensive. To understand more about this subject area I recommend such platforms as a college education.
 
 Most Reactions in Destroy are 'hard-coded' - the reactants and products are unambiguous, certain species, for example:
 
@@ -18,7 +18,7 @@ In this example, the first three species are not defined single molecules, but r
 
 # Defining A Group
 
-Groups should extend the abstract class `Group`, and (1) include all relevant Atoms as private attributes, (2) with suitable getters, and (3) the only way of setting being in the initiation. I will use the example of a Carboxylic Acid Group.
+Groups should extend the abstract class `Group`, (1) include all relevant Atoms as private attributes (2) with suitable getters, and (3) the only way of setting being in the initiation. I will use the example of a Carboxylic Acid Group.
 
 ```java
 import com.petrolpark.destroy.chemistry.Atom;
@@ -58,6 +58,39 @@ public class CarboxlyicAcidGroup extends Group {
 };
 ```
 
+You will also want to include any methods you might need for informing Reactions - for example, if this was the Alcohol Group, it would be good to have a method like `getOrder()` to indicate whether it was primary, secondary or tertiary.
+
+# Group Finders
+
+The system must be able to identify what constitutes your Group. This is done with a Group Finder. Group Finder objects have a method `findGroups()` which is called every time a new Molecule is created, or a Molecule is deserialized. The method `findGroups()` is passed the 'structure' of the Molecule (a `Map` mapping all Atoms in the Molecule to the list of Bonds each Atom has), and should return a list of Group objects.
+
+You only need one Group Finder (as a single one can handle all your Groups), but you may wish to add more for cleanliness. Group Finders should extend the abstract class `Group Finder`. Ensure the super is called in the constructor.
+
+```java
+public class CarboxylicAcidGroupFinder {
+    public CarboxylicAcidGroupFinder() {
+        super();
+    };
+
+    public List<Group> findGroups(Map<Atom, Bond> structure) {
+        List<CarboxylicAcidGroup> groups = new ArrayList<>();
+        for (Atom atom : structure.keySet()) {
+            //do the logic that determines if an Atom is part of your Group
+            groups.add(new CarboxylicAcidGroup(atom, otherAtom1, otherAtom2, otherAtom3);
+        };
+        return groups;
+    };
+    
+};
+```
+
+To alert Destroy to the fact your Group Finder exists (so it can then use the Group Finder in the circumstances described above), simply instantiate the class (for example, by calling the following `register` method from your main mod class). **Ensure this is done before you register your Molecules.**
+
+```java
+public static void register() {
+    CarboxylicAcidGroupFinder finder = new CarboxylicAcidGroupFinder();
+}'
+```
 
 
 
