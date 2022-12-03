@@ -1,1 +1,1 @@
-Welcome to the Destroy wiki!
+Welcome to the Destroy! As this Wiki is geared more around the technical aspects of Destroy, you are more likely to find what you are looking for on [the CurseForge page](https://www.curseforge.com/minecraft/mc-mods/create-destroy).
