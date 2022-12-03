@@ -8,7 +8,7 @@ Most Reactions in Destroy are 'hard-coded' - the reactants and products are unam
 
 `Methyl Acetate + Carbon Monoxide -> Acetic Anhydride`
 
-All three species here have defined structures. Adding unambiguous Reactions to your Destroy add-on is easy and there is sufficient documentation in [https://github.com/petrolpark/Destroy/tree/main/src/main/java/com/petrolpark/destroy/chemistry/Reaction.java](the source).
+All three species here have defined structures. Adding unambiguous Reactions to your Destroy add-on is easy and there is sufficient documentation in [the source](https://github.com/petrolpark/Destroy/tree/main/src/main/java/com/petrolpark/destroy/chemistry/Reaction.java).
 
 However, organic chemistry is modular and so Reactions can be 'generic' - taking place between any members of homologous series (groups of chemicals containing the same motif). An example of a generic Reaction would be:
 
@@ -18,7 +18,7 @@ In this example, the first three species are not defined single molecules, but r
 
 # Defining A Group
 
-Groups should extend the abstract class `Group`, (1) include all relevant Atoms as private attributes (2) with suitable getters, and (3) the only way of setting being in the initiation. The methods `getName()` and `getExampleMolecule()` are also used for aesthetic purposes. I will use the example of a Carboxylic Acid Group.
+Groups should extend the abstract class `Group`, (1) include all relevant Atoms as private attributes (2) with suitable getters, and (3) the only way of setting being in the initiation. The method `getExampleMolecule()` is used for aesthetic purposes. I will use the example of a Carboxylic Acid Group.
 
 ```java
 public class CarboxlyicAcidGroup extends Group {
@@ -51,11 +51,6 @@ public class CarboxlyicAcidGroup extends Group {
 
     public Atom getProton() {
         return this.proton;
-    };
-
-    @Override
-    public Component getName() {
-        return Component.literal("Carboxylic Acid");
     };
 
     @Override
