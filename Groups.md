@@ -18,28 +18,28 @@ In this example, the first three species are not defined single molecules, but r
 
 # Defining A Group
 
-Groups should extend the abstract class `Group`, and include all relevant Atoms as private attributes, with suitable getters, and the only way of setting being in the initiation. I will use the example of a Carboxylic Acid Group.
+Groups should extend the abstract class `Group`, and (1) include all relevant Atoms as private attributes, (2) with suitable getters, and (3) the only way of setting being in the initiation. I will use the example of a Carboxylic Acid Group.
 
 ```java
 import com.petrolpark.destroy.chemistry.Atom;
 import com.petrolpark.destroy.chemistry.Group;
 
 public class CarboxlyicAcidGroup extends Group {
-    //all relevant Atoms as private attributes:
+    //(1) all relevant Atoms as private attributes:
     private Atom carbon;
     private Atom carbonylOxygen;
     private Atom alcoholOxygen;
     private Atom proton;
 
     public CarboxlyicAcidGroup(Atom carbon, Atom carbonylOxygen, Atom alcoholOxygen, Atom proton) {
-        //attributes are only set in the initiation:
+        //(3) attributes are only set in the initiation:
         this.carbon = carbon;
         this.carbonylOxygen = carbonylOxygen;
         this.alcoholOxygen = alcoholOxygen;
         this.proton = proton;
     };
     
-    //getters for all Atoms:
+    //(2) getters for all Atoms:
     public Atom getCarbon() {
         return this.carbon;
     };
