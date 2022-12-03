@@ -18,7 +18,7 @@ In this example, the first three species are not defined single molecules, but r
 
 # Defining A Group
 
-Groups should extend the abstract class `Group`, (1) include all relevant Atoms as private attributes (2) with suitable getters, and (3) the only way of setting being in the initiation. I will use the example of a Carboxylic Acid Group.
+Groups should extend the abstract class `Group`, (1) include all relevant Atoms as private attributes (2) with suitable getters, and (3) the only way of setting being in the initiation. The methods `getName()` and `getExampleMolecule()` are also used for aesthetic purposes. I will use the example of a Carboxylic Acid Group.
 
 ```java
 public class CarboxlyicAcidGroup extends Group {
@@ -52,6 +52,16 @@ public class CarboxlyicAcidGroup extends Group {
     public Atom getProton() {
         return this.proton;
     };
+
+    @Override
+    public Component getName() {
+        return Component.literal("Carboxylic Acid");
+    };
+
+    @Override
+    public Molecule getExampleMolecule() {
+        return DestroyMolecules.GENERIC_CARBOXYLIC_ACID;
+    };
 };
 ```
 
@@ -61,7 +71,7 @@ You will also want to include any methods you might need for informing Reactions
 
 The system must be able to identify what constitutes your Group. This is done with a Group Finder. Group Finder objects have a method `findGroups()` which is called every time a new Molecule is created, or a Molecule is deserialized. The method `findGroups()` is passed the 'structure' of the Molecule (a `Map` mapping all Atoms in the Molecule to the list of Bonds each Atom has), and should return a list of Group objects.
 
-You only need one Group Finder (as a single one can handle all your Groups), but you may wish to add more for cleanliness. Group Finders should extend the abstract class `Group Finder`. Ensure the super is called in the constructor.
+You only need one Group Finder, as a single one can handle all your Groups, and can be used to prevent conflicts (for example, two different finders assigning a carbon as both being in a Carboxylic Acid Group and a Carbonyl Group). However you may wish to add more than one Group Finder for cleanliness. Group Finders should extend the abstract class `Group Finder`. Ensure the super is called in the constructor.
 
 ```java
 public class MyNewGroupFinder extends GroupFinder {
