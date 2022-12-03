@@ -21,9 +21,6 @@ In this example, the first three species are not defined single molecules, but r
 Groups should extend the abstract class `Group`, (1) include all relevant Atoms as private attributes (2) with suitable getters, and (3) the only way of setting being in the initiation. I will use the example of a Carboxylic Acid Group.
 
 ```java
-import com.petrolpark.destroy.chemistry.Atom;
-import com.petrolpark.destroy.chemistry.Group;
-
 public class CarboxlyicAcidGroup extends Group {
     //(1) all relevant Atoms as private attributes:
     private Atom carbon;
@@ -67,8 +64,8 @@ The system must be able to identify what constitutes your Group. This is done wi
 You only need one Group Finder (as a single one can handle all your Groups), but you may wish to add more for cleanliness. Group Finders should extend the abstract class `Group Finder`. Ensure the super is called in the constructor.
 
 ```java
-public class CarboxylicAcidGroupFinder {
-    public CarboxylicAcidGroupFinder() {
+public class MyNewGroupFinder extends GroupFinder {
+    public MyNewGroupFinder() {
         super();
     };
 
@@ -76,7 +73,7 @@ public class CarboxylicAcidGroupFinder {
     public List<? extends Group> findGroups(Map<Atom, Bond> structure) {
         List<Group> groups = new ArrayList<>();
         for (Atom atom : structure.keySet()) {
-            //do the logic that determines if an Atom is part of this Group
+            //do the logic that determines if an Atom is part of a Group
             groups.add(new CarboxylicAcidGroup(atom, otherAtom1, otherAtom2, otherAtom3);
         };
         return groups;
@@ -89,7 +86,7 @@ To alert Destroy to the fact your Group Finder exists (so it can then use the Gr
 
 ```java
 public static void register() {
-    CarboxylicAcidGroupFinder finder = new CarboxylicAcidGroupFinder();
+    MyNewGroupFinder finder = new MyNewGroupFinder();
 };
 ```
 
