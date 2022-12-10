@@ -32,4 +32,4 @@ For example:
 * 1,3-dimethylbenzene: `benzene:C,,C,,,`
 
 Each substituent can be a Chain Molecule, for example:
-* Aspirin: `benzene:C(=O)(OH+3.5),OC(=O)C,,,,`
+* Aspirin: `benzene:C(=O)OH+3.5,OC(=O)C,,,,`
