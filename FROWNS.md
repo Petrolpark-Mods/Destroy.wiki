@@ -15,7 +15,7 @@ FROWNS strings of linear and branched Molecules must be preceeded with the ident
 * 3-(dimethylethyl)-pentane: `linear:CCC(C(C)(C)C)CC`
 
 Acidic Protons are notated as `H+<pkA>`, for example:
-* Butanoic Acid: `linear:CCCC(=O)(OH+4.82)`
+* Butanoic Acid: `linear:CCCC(=O)OH+4.82`
 
 Double (2c4e) bonds are notated as `=`, triple (2c6e) bonds as `#`, and 'aromatic bonds' (a term I invented for interactions best represented in Lewis structures as one-and-a-half single bonds, i.e. 2c3e bonds) as `~`. For example:
 * Buta-1,3-diene: `linear:C=CC=C`
