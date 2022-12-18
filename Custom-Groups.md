@@ -18,7 +18,7 @@ In this example, the first three species are not defined single molecules, but r
 
 # Defining A Group
 
-Groups should extend the abstract class `Group`, (1) include all relevant Atoms as private attributes (2) with suitable getters, and (3) the only way of setting being in the initiation. Additionally, you must (4) include a static method `getID()`, which returns a unique String. The method `getExampleMolecule()` is used for aesthetic purposes. I will use the example of a Carboxylic Acid Group.
+Groups should extend the abstract class `Group`, (1) include all relevant Atoms as private attributes (2) with suitable getters, and (3) the only way of setting being in the initiation. Additionally, you must (4) override the method `getID()`, to return a unique String. The method `getExampleMolecule()` is used for aesthetic purposes. I will use the example of a Carboxylic Acid Group.
 
 ```java
 public class CarboxlyicAcidGroup extends Group {
@@ -53,8 +53,8 @@ public class CarboxlyicAcidGroup extends Group {
         return this.proton;
     };
 
-    //(4) public static 'getID' method
-    public static String getID() {
+    @Override
+    public String getID() {
         return "CARBOXYLIC_ACID";
     };
 
