@@ -21,7 +21,7 @@ To add your own custom Reactions, you must create a class extending either `Sing
 I will use the example of the substitution of a chloride for a hydroxide, which would be declared thusly:
 
 ```java
-//(1) naming convention is plural of Generic Reaction
+//(1) naming convention is plural of Generic Reaction                 (2) generic class is reacting Group
 public class HydroxideSubstitutions extends SingleGroupGenericReaction<ChlorideGroup> {
 
     //(3) constructor supers supplier
