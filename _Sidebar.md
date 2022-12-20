@@ -2,3 +2,4 @@
 ### For Developers
 &nbsp;&nbsp;&nbsp;[FROWNS](https://github.com/petrolpark/Destroy/wiki/FROWNS)<br>
 &nbsp;&nbsp;&nbsp;[Custom Groups](https://github.com/petrolpark/Destroy/wiki/Custom-Groups)
+&nbsp;&nbsp;&nbsp;[Custom Generic Reactions](https://github.com/petrolpark/Destroy/wiki/Custom-Generic-Reactions)
