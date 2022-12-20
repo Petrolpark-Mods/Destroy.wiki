@@ -74,6 +74,8 @@ public class MyModGenericReactions {
 }
 ```
 
+No, it's not pretty, but it's very late and I'm tired.
+
 For reference, your main mod file should look like this (i.e. have all these things registered in this order):
 
 ```java
