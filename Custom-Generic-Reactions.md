@@ -62,7 +62,7 @@ public class SomeGroup extends Group {
 }
 ```
 
-Then instantiate your Generic Reaction in an index you register **after** all your custom `Group Finder`s and `Molecule`s: 
+Then instantiate your Generic Reaction in an index you register **after** all your custom `Group Finder` and `Molecule`s: 
 
 ```java
 public class MyModGenericReactions {
@@ -78,8 +78,8 @@ For reference, your main mod file should look like this (i.e. have all these thi
 
 ```java
     //...
+    MyModGroupFinder.register();
     MyModMolecules.register();
-    MyModGroupFinders.register();
     MyModReactions.register();
     MyModGenericReactions.register();
     //...
