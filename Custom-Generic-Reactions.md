@@ -44,5 +44,45 @@ public class Esterifications extends DoubleGroupGenericReaction<AlcoholGroup, Ca
 }
 ```
 
+As for the contents of `generateReaction`, there is no boilerplate to go over, but note that you will find the methods of `ReactionBuilder` and `Formula` useful - I have hopefully given sufficient information for the use of them in their JavaDocs. For the hydroxide-substitution-of-chlorides example, check [the source](https://github.com/petrolpark/Destroy/blob/main/src/main/java/com/petrolpark/destroy/chemistry/index/HydroxideSubstitutions.java).
+
+## Registering
+
+Finally, so Destroy actually knows your Generic Reaction exists, you will need to instantiate it. For this, I would recommend adding this parameterless constructor to your Groups:
+
+```java
+public class SomeGroup extends Group {
+
+    public SomeGroup() {
+        super();
+    };
+
+    //...
+
+}
+```
+
+Then instantiate your Generic Reaction in an index you register **after** all your custom `Group Finder`s and `Molecule`s: 
+
+```java
+public class MyModGenericReactions {
+
+    public static final MyGenericReactions MY_GENERIC_REACTIONS = new MyGenericReactions(MyGroup::new);
+
+    public static void register() {};
+
+}
+```
+
+For reference, your main mod file should look like this (i.e. have all these things registered in this order):
+
+```java
+    //...
+    MyModMolecules.register();
+    MyModGroupFinders.register();
+    MyModReactions.register();
+    MyModGenericReactions.register();
+    //...
+```
 
 
