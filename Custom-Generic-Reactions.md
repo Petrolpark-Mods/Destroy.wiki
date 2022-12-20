@@ -10,7 +10,7 @@ However, organic chemistry is modular and so Reactions can be 'generic' - taking
 
 `Carboxylic Acid + Alcohol -> Ester + Water`
 
-In this example, the first three species are not defined single molecules, but rather entire sets - there are an infinite number of molecules which are carboxylic acids. The way Destroy deals with Reactions like these is by identifying 'Groups' - tantamount to functional groups in chemistry. Carboxylic acids are all Molecules containing the 'Carboxylic Acid Group'. If you haven't already, read about [implementing Groups](https://github.com/petrolpark/Destroy/wiki/Custom-Groups) before continuing.
+In this example, the first three species are not *specific* molecules, but rather entire sets - there are an infinite number of molecules which are carboxylic acids. The way Destroy deals with Reactions like these is by identifying 'Groups' - tantamount to functional groups in chemistry. Carboxylic acids are all Molecules containing the 'Carboxylic Acid Group'. If you haven't already, read about [implementing Groups](https://github.com/petrolpark/Destroy/wiki/Custom-Groups) before continuing.
 
 # Implementation
 
