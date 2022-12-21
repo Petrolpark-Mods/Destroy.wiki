@@ -81,7 +81,7 @@ To alert Destroy to the fact your Group Finder exists (so it can then use the Gr
 
 ```java
 public static void register() {
-    MyNewGroupFinder finder = new MyNewGroupFinder();
+    new MyNewGroupFinder();
 };
 ```
 
