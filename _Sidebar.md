@@ -1,4 +1,5 @@
 ### [Home](https://github.com/petrolpark/Destroy/wiki/Home)
+[Upcoming Features](https://github.com/petrolpark/Destroy/wiki/Upcoming-Features)<br>
 ### For Developers
 &nbsp;&nbsp;&nbsp;[FROWNS](https://github.com/petrolpark/Destroy/wiki/FROWNS)<br>
 &nbsp;&nbsp;&nbsp;[Custom Groups](https://github.com/petrolpark/Destroy/wiki/Custom-Groups)<br>
