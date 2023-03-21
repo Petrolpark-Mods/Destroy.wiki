@@ -28,4 +28,4 @@ All of these features (and any others not yet thought up) will of course be made
 ### Technical Changes
 
 * Data-driven Molecules and Reactions (allowing for the creation of Molecules and Reactions just using datapacks)
-* Data-drive crop mutation/phytomining
+* Data-driven crop mutation/phytomining
