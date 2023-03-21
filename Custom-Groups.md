@@ -1,4 +1,4 @@
-Destroy facilitates third-party add-ons to itself which explore areas of chemistry that Destroy does not - for example, Destroy does not currently include extensive alkyne chemistry, but if you wanted to make that in an add-on then the way to do that would be through Groups and [Generic Reactions](https://github.com/petrolpark/Destroy/wiki/Custom-Generic-Reactions).
+Destroy facilitates third-party add-ons to itself which explore areas of chemistry that Destroy does not - for example, Destroy does not currently include extensive alkyne chemistry, but if you wanted to make that in an add-on then the way to do that would be through Groups and [Generic Reactions](https://github.com/petrolpark/Destroy/wiki/Custom-Generic-Reactions). Before making an add-on consult the [currently planned features](https://github.com/petrolpark/Destroy/wiki/Upcoming-Features) to avoid a conflict.
 
 # Defining A Group
 
