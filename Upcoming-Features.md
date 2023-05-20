@@ -30,3 +30,4 @@ All of these features (and any others not yet thought up) will of course be made
 * Deferred Registers for Molecules, Generic Reactions, Reactions and Group Finders
 * Data-driven Molecules and Reactions (allowing for the creation of Molecules and Reactions just using datapacks)
 * Data-driven crop mutation/phytomining
+* Molecule serialization and render generation being threaded
