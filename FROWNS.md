@@ -7,29 +7,29 @@ I will attempt to explain, but the best way to understand is probably by checkin
 ## Chain Notation
 FROWNS is very similar to SMILES with regards to acylcic compounds - I'm not going to retype what you can perfectly easily find on [the Wikipedia page](https://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system), so go and check that for your starter course on SMILES. Instead I will simply highlight the differences between SMILES and FROWNS.
 
-FROWNS strings of linear and branched Molecules must be preceeded with the identifier `linear`. Examples of simple Molecules:
-* Methane: `linear:C`
-* Ethane: `linear:CC`
-* Ethanol: `linear:CCO`
-* Propan-2-ol: `linear:CC(O)C`
-* 3-(dimethylethyl)-pentane: `linear:CCC(C(C)(C)C)CC`
+FROWNS strings of linear and branched Molecules must be preceded with the identifier `destroy:linear`. Examples of simple Molecules:
+* Methane: `destroy:linear:C`
+* Ethane: `destroy:linear:CC`
+* Ethanol: `destroy:linear:CCO`
+* Propan-2-ol: `destroy:linear:CC(O)C`
+* 3-(dimethylethyl)-pentane: `destroy:linear:CCC(C(C)(C)C)CC`
 
 Acidic Protons are notated as `H+<pkA>`, for example:
-* Butanoic Acid: `linear:CCCC(=O)OH+4.82`
+* Butanoic Acid: `destroy:linear:CCCC(=O)OH+4.82`
 
 Double (2c4e) bonds are notated as `=`, triple (2c6e) bonds as `#`, and 'aromatic bonds' (a term I invented for interactions best represented in Lewis structures as one-and-a-half single bonds, i.e. 2c3e bonds) as `~`. For example:
-* Buta-1,3-diene: `linear:C=CC=C`
-* Ethanenitrile: `linear:CC#N`
-* Acetate anion: `linear:CC(~O)~O`
+* Buta-1,3-diene: `destroy:linear:C=CC=C`
+* Ethanenitrile: `destroy:linear:CC#N`
+* Acetate anion: `destroy:linear:CC(~O)~O`
 
-Importantly, if an Atom is double (or otherwise non-single) bonded to the next Atom, and has a side group, the double bond notation must come first. For example chloroethene is `linear:C=(Cl)C` and not `linear:C(Cl)=C`.
+Importantly, if an Atom is double (or otherwise non-single) bonded to the next Atom, and has a side group, the double bond notation must come first. For example chloroethene is `destroy:linear:C=(Cl)C` and not `destroy:linear:C(Cl)=C`.
 
 ## Cyclic vs Acyclic Compounds
 To save myself a nightmare when rendering cyclic Molecules in 3D, all cyclic Molecules must be represented as derivatives of the simplest topologically equivalent cycle (this is where the 'Fairly Restrictive' in FROWNS comes from). Each cycle has hard-coded positions (see below), and the FROWNS string looks like this: `<cycle>:<substituent1>,<substituent2>,<substituent3>,...`.
 For example:
-* Benzene: `benzene:,,,,,`
-* Methylbenzene: `benzene:C,,,,,`
-* 1,3-dimethylbenzene: `benzene:C,,C,,,`
+* Benzene: `destroy:benzene:,,,,,`
+* Methylbenzene: `destroy:benzene:C,,,,,`
+* 1,3-dimethylbenzene: `destroy:benzene:C,,C,,,`
 
 Each substituent can be a Chain Molecule, for example:
-* Aspirin: `benzene:C(=O)OH+3.5,OC(=O)C,,,,`
+* Aspirin: `destroy:benzene:C(=O)OH+3.5,OC(=O)C,,,,`
