@@ -12,13 +12,14 @@ The following new products are planned for the full release of Destroy.
 
 The following features are planned but have no set timescale.
 
-* Sulfur Chemistry and Phosphorus Chemistry
-* Electrochemistry
+* Sulfur chemistry and phosphorus chemistry
+* Much more involved electrochemistry
 
 ### Major Content Updates
 
 The following are planned for some time much further down the road.
 
+* Bots (think Factorio)
 * Biology (e.g. diseases, cloning, and possibly nutrition)
 * Nuclear Reactors
 * Particle Physics (involving transmutation using particle colliders)
