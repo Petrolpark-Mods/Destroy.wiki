@@ -25,7 +25,7 @@ Double (2c4e) bonds are notated as `=`, triple (2c6e) bonds as `#`, and 'aromati
 Importantly, if an Atom is double (or otherwise non-single) bonded to the next Atom, and has a side group, the double bond notation must come first. For example chloroethene is `destroy:linear:C=(Cl)C` and not `destroy:linear:C(Cl)=C`.
 
 ## Cyclic vs Acyclic Compounds
-To save myself a nightmare when rendering cyclic Molecules in 3D, all cyclic Molecules must be represented as derivatives of the simplest topologically equivalent cycle (this is where the 'Fairly Restrictive' in FROWNS comes from). Each cycle has hard-coded positions (see below), and the FROWNS string looks like this: `<cycle>:<substituent1>,<substituent2>,<substituent3>,...`.
+To save myself a nightmare when rendering cyclic Molecules in 3D, all cyclic Molecules must be represented as derivatives of the simplest 'topologically' equivalent cycle (this is where the 'Fairly Restrictive' in FROWNS comes from). Each cycle has hard-coded positions, and the FROWNS string looks like this: `<cycle>:<substituent1>,<substituent2>,<substituent3>,...`.
 For example:
 * Benzene: `destroy:benzene:,,,,,`
 * Methylbenzene: `destroy:benzene:C,,,,,`
