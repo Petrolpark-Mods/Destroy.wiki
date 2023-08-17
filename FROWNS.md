@@ -33,3 +33,7 @@ For example:
 
 Each substituent can be a Chain Molecule, for example:
 * Aspirin: `destroy:benzene:C(=O)OH+3.5,OC(=O)C,,,,`
+
+For Topologies with no side chains, some filler text must be added to avoid deserialization errors. This text is ignored. For example:
+* Sulfur: `destroy:octasulfur:hello`
+It's scuffed but oh well.
