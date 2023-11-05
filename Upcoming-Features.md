@@ -21,8 +21,6 @@ The following are planned for some time much further down the road.
 
 * Bots (think Factorio)
 * Biology (e.g. diseases, cloning, and possibly nutrition)
-* Nuclear Reactors
-* Particle Physics (involving transmutation using particle colliders)
 
 All of these features (and any others not yet thought up) will of course be made to fit the Create & Destroy play styles, and not be ridiculously overcomplicated and scientific.
 
