@@ -10,7 +10,7 @@ All FROWNS strings are of the format `<namespace>:<topology>:<group(s)>`.
 
 `<topology>` is explained [here](https://github.com/petrolpark/Destroy/wiki/FROWNS#cyclic-vs-acyclic-compounds).
 
-`<group(s)>` is explained [here]((https://github.com/petrolpark/Destroy/wiki/FROWNS#chain-notation).
+`<group(s)>` is explained [here](https://github.com/petrolpark/Destroy/wiki/FROWNS#chain-notation).
 
 ## Chain Notation
 FROWNS is very similar to SMILES with regards to acylcic compounds - I'm not going to retype what you can perfectly easily find on [the Wikipedia page](https://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system), so go and check that for your starter course on SMILES. Instead I will simply highlight the differences between SMILES and FROWNS.
