@@ -2,54 +2,44 @@ Destroy facilitates third-party add-ons to itself which explore areas of chemist
 
 # Defining A Group
 
-Groups should extend the abstract class `Group`, (1) include all relevant Atoms as private attributes (2) with suitable getters, and (3) the only way of setting being in the initiation. Additionally, you must (4) override the method `getID()`, to return a unique String. The method `getExampleMolecule()` is used for aesthetic purposes. I will use the example of a Carboxylic Acid Group.
+Groups classes should extend the abstract class `Group` with themselves as the generic type parameter, (1) include all relevant Atoms as public final attributes, and (2) the only way of setting being in the initiation. Additionally, you must (4) override the method `getID()`, to return a unique String. The method `getExampleMolecule()` is used for aesthetic purposes. I will use the example of a Carboxylic Acid Group.
 
 ```java
-public class CarboxlyicAcidGroup extends Group {
-    //(1) all relevant Atoms as private attributes:
-    private Atom carbon;
-    private Atom carbonylOxygen;
-    private Atom alcoholOxygen;
-    private Atom proton;
+public class CarboxlyicAcidGroup extends Group<CarboxlyicAcidGroup> {
+    //(1) all relevant Atoms as public final attributes:
+    public final carbon;
+    public final carbonylOxygen;
+    public final Atom alcoholOxygen;
+    public Atom proton;
 
     public CarboxlyicAcidGroup(Atom carbon, Atom carbonylOxygen, Atom alcoholOxygen, Atom proton) {
-        //(3) attributes are only set in the initiation:
+        //(2) attributes are only set in the initiation:
         this.carbon = carbon;
         this.carbonylOxygen = carbonylOxygen;
         this.alcoholOxygen = alcoholOxygen;
         this.proton = proton;
     };
-    
-    //(2) getters for all Atoms:
-    public Atom getCarbon() {
-        return this.carbon;
-    };
 
-    public Atom getCarbonylOxygen() {
-        return this.carbonylOxygen;
-    };
-
-    public Atom getAlcoholOxygen() {
-        return this.alcoholOxygen;
-    };
-
-    public Atom getProton() {
-        return this.proton;
-    };
-
+    // (3) Group Type getter
     @Override
-    public String getID() {
-        return "CARBOXYLIC_ACID";
-    };
-
-    @Override
-    public Molecule getExampleMolecule() {
-        return DestroyMolecules.GENERIC_CARBOXYLIC_ACID;
+    public String getGroupType() {
+        return MyModsGroupTypes.CARBOXYLIC_ACID;
     };
 };
 ```
 
 You will also want to include any methods you might need for informing Reactions - for example, if this was the Alcohol Group, it would be good to have a method like `getOrder()` to indicate whether it was primary, secondary or tertiary.
+
+# Group Types
+
+Separately to the group class, you must define Group Types.
+
+```java
+public class MyModsGroupTypes {
+    
+    public static final GroupType<CarboxylicAcidGroup> CARBOXLYIC_ACID = new GroupType<>(() -> MyModsMolecule.EXAMPLE_CARBOXLYIC_ACID);
+};
+```
 
 # Group Finders
 
