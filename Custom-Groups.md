@@ -41,6 +41,8 @@ public class MyModsGroupTypes {
 };
 ```
 
+You can see the constructor takes a supplier of a Molecule. This Molecule is used, for example, in JEI for generating the exemplar [Generic Reactions](https://github.com/petrolpark/Destroy/wiki/Custom-Generic-Reactions) applicable to your Group. Obviously the example Molecule should contain the Group (or else an exception will be raised).
+
 # Group Finders
 
 The system must be able to identify what constitutes your Group. This is done with a Group Finder. Group Finder objects have a method `findGroups()` which is called every time a new Molecule is created, or a Molecule is deserialized. The method `findGroups()` is passed the 'structure' of the Molecule (a `Map` mapping all Atoms in the Molecule to the list of Bonds each Atom has), and should return a list of Group objects.
