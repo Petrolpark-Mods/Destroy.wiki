@@ -2,15 +2,15 @@ Destroy facilitates third-party add-ons to itself which explore areas of chemist
 
 # Defining A Group
 
-Groups classes should extend the abstract class `Group` with themselves as the generic type parameter, (1) include all relevant Atoms as public final attributes, and (2) the only way of setting being in the initiation. Additionally, you must (4) override the method `getID()`, to return a unique String. The method `getExampleMolecule()` is used for aesthetic purposes. I will use the example of a Carboxylic Acid Group.
+Groups classes should extend the abstract class `Group` with themselves as the generic type parameter, (1) include all relevant Atoms as public final attributes, and (2) the only way of setting being in the initiation. Additionally, you must (3) override the method `getGroupType()`, to return a [Group Type](https://github.com/petrolpark/Destroy/wiki/Custom-Groups#Group-Types). you will define later.
 
 ```java
 public class CarboxlyicAcidGroup extends Group<CarboxlyicAcidGroup> {
     //(1) all relevant Atoms as public final attributes:
-    public final carbon;
-    public final carbonylOxygen;
+    public final Atom carbon;
+    public final Atom carbonylOxygen;
     public final Atom alcoholOxygen;
-    public Atom proton;
+    public final Atom proton;
 
     public CarboxlyicAcidGroup(Atom carbon, Atom carbonylOxygen, Atom alcoholOxygen, Atom proton) {
         //(2) attributes are only set in the initiation:
@@ -28,7 +28,7 @@ public class CarboxlyicAcidGroup extends Group<CarboxlyicAcidGroup> {
 };
 ```
 
-You will also want to include any methods you might need for informing Reactions - for example, if this was the Alcohol Group, it would be good to have a method like `getOrder()` to indicate whether it was primary, secondary or tertiary.
+You will also want to include any methods you might need for informing Reactions - for example, if this was the alcohol group, it would be good to have a method like `getOrder()` to indicate whether it was primary, secondary or tertiary.
 
 # Group Types
 
