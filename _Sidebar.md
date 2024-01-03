@@ -5,3 +5,5 @@
 &nbsp;&nbsp;&nbsp;[FROWNS](https://github.com/petrolpark/Destroy/wiki/FROWNS)<br>
 &nbsp;&nbsp;&nbsp;[Custom Groups](https://github.com/petrolpark/Destroy/wiki/Custom-Groups)<br>
 &nbsp;&nbsp;&nbsp;[Custom Generic Reactions](https://github.com/petrolpark/Destroy/wiki/Custom-Generic-Reactions)
+### Changelogs
+&nbsp;&nbsp;&nbsp;[0.1](https://github.com/petrolpark/Destroy/wiki/0.1)<br>
