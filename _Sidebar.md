@@ -7,3 +7,4 @@
 &nbsp;&nbsp;&nbsp;[Custom Generic Reactions](https://github.com/petrolpark/Destroy/wiki/Custom-Generic-Reactions)
 ### Changelogs
 &nbsp;&nbsp;&nbsp;[0.1](https://github.com/petrolpark/Destroy/wiki/0.1)<br>
+&nbsp;&nbsp;&nbsp;[0.2](https://github.com/petrolpark/Destroy/wiki/0.2)<br>
