@@ -20,3 +20,5 @@ By releasing chemicals into the air (through open-ended Fluid Pipes or by destro
 * Crops will be less likely to grow
 * Exposed organic blocks have an increasing chance of being destroyed when it rains
 
+Pollution of all types naturally decreases over time. You can decrease Smog, Greenhouse Gas and Acid Rain by planting trees.
+
