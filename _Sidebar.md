@@ -10,3 +10,4 @@ It'll Get Beta<br>
 &nbsp;&nbsp;&nbsp;[0.1](https://github.com/petrolpark/Destroy/wiki/0.1)<br>
 &nbsp;&nbsp;&nbsp;[0.2](https://github.com/petrolpark/Destroy/wiki/0.2)<br>
 &nbsp;&nbsp;&nbsp;[0.3](https://github.com/petrolpark/Destroy/wiki/0.3)<br>
+&nbsp;&nbsp;&nbsp;[0.4](https://github.com/petrolpark/Destroy/wiki/0.4)<br>
