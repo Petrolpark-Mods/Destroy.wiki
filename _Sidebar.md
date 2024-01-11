@@ -3,7 +3,7 @@
 [Pollution](https://github.com/petrolpark/Destroy/wiki/Pollution)<br>
 ### For Developers
 &nbsp;&nbsp;&nbsp;[FROWNS](https://github.com/petrolpark/Destroy/wiki/FROWNS)<br>
-&nbsp;&nbsp;&nbsp;[FROWNS](https://github.com/petrolpark/Destroy/wiki/Chemistry-Definitions)<br>
+&nbsp;&nbsp;&nbsp;[Chemistry Definitions](https://github.com/petrolpark/Destroy/wiki/Chemistry-Definitions)<br>
 &nbsp;&nbsp;&nbsp;[Custom Groups](https://github.com/petrolpark/Destroy/wiki/Custom-Groups)<br>
 &nbsp;&nbsp;&nbsp;[Custom Generic Reactions](https://github.com/petrolpark/Destroy/wiki/Custom-Generic-Reactions)
 ### Changelogs
