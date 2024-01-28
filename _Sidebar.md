@@ -14,3 +14,4 @@ It'll Get Beta<br>
 &nbsp;&nbsp;&nbsp;[0.4](https://github.com/petrolpark/Destroy/wiki/0.4)<br>
 &nbsp;&nbsp;&nbsp;[0.5](https://github.com/petrolpark/Destroy/wiki/0.5)<br>
 &nbsp;&nbsp;&nbsp;[0.6](https://github.com/petrolpark/Destroy/wiki/0.6)<br>
+&nbsp;&nbsp;&nbsp;[0.7](https://github.com/petrolpark/Destroy/wiki/0.7)<br>
