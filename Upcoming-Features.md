@@ -16,6 +16,7 @@ The following new organic products are being considered for the full release of 
 * Flavourings*: Benzaldehyde, Cinnamaldehyde, Safrole and Vanillin
 * Anol*, a xenoestrogen
 * Cubane, glow sticks*, flame retardants, tear gas, leaded petrol, and indigo*
+* CVD*
 
 Destroy 1.0 will expand slightly more into inorganic chemistry, adding redox reactions in a similar vein to the existing Generic Reactions. This will allow for a slightly more involved ore processing system.
 
