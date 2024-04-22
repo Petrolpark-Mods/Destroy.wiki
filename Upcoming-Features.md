@@ -5,7 +5,7 @@ Destroy is designed to be easily expanded upon by other mods and is open to sugg
 * Colorimeter - a block which can measure the concentration of a given Molecule, making automation of chemicals feasible
 * Turbine - generate rotational stress with hot gases
 * A way to burn chemicals to generate heat for Vats
-* Variator
+* Variator*
 
 ### Chemical Additions
 
