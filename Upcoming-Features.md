@@ -26,7 +26,7 @@ Destroy 1.0 will expand slightly more into inorganic chemistry, adding redox rea
 
 ### Technical Changes
 
-* Deferred Registers for Molecules, Generic Reactions, Reactions and Group Finders
+* Rework of the way Molecules, Reactions etc. are registered
 * Data-driven Molecules and Reactions (allowing for the creation of Molecules and Reactions just using datapacks)
 * Data-driven crop mutation/phytomining
 
