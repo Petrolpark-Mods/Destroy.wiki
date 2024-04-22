@@ -17,21 +17,12 @@ The following new organic products are being considered for the full release of 
 * Anol*, a xenoestrogen
 * Cubane, glow sticks*, flame retardants, tear gas, leaded petrol, and indigo*
 * CVD*
+* A more sandbox explosives system - rather than a few crafting recipes for some explosives with unique abilities, you will be able to create custom mixes with abilities depending on the custom content
 
 Destroy 1.0 will expand slightly more into inorganic chemistry, adding redox reactions in a similar vein to the existing Generic Reactions. This will allow for a slightly more involved ore processing system.
 
 * Sulfur chemistry and phosphorus chemistry*
 * More involved electrochemistry
-
-### 
-
-### Major Content Updates
-
-The following are planned for some time much further down the road.
-
-* A more sandbox explosives system - rather than a few crafting recipes for some explosives with unique abilities, you will be able to create custom mixes with abilities depending on the custom content
-* Cybernetics*
-* Bots* (think Factorio)
 
 ### Technical Changes
 
