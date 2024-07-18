@@ -1,4 +1,4 @@
-## The information on this page will become irrelevant in an upcoming update due to an rewrite of the chemistry API!
+## The information on this page will become irrelevant in an upcoming update due to a rewrite of the chemistry API!
 
 This whole thing is going to be pretty chemistry-intensive. To understand more about this subject area I recommend such platforms as a college education.
 
