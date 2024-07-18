@@ -5,6 +5,6 @@ You will hopefully find a lot of the information you need in the in-game Ponders
 * [Modrinth](https://modrinth.com/mod/destroy), the mod's main page
 * [Discord](https://discord.gg/6EBJ3AzbHu), where members of the community may be able to help
 * [Patreon](https://www.patreon.com/petrolpark), for information on Badges
-* [Unofficial, Community-Run Wiki](https://destroymod.miraheze.org/wiki/Main_Page), for crowdsourced information and tutorials
+* [Unofficial Community-Run Wiki](https://destroymod.miraheze.org/wiki/Main_Page), for crowdsourced information and tutorials
 
 This Wiki is geared more around the technical aspects of Destroy and is aimed at add-on developers and modpack builders. Even so, I have spent a great deal of time adding JavaDocs and comments to Destroy's chemistry system so most of the information you need should be right there in the IDE.
