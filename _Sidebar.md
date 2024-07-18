@@ -6,13 +6,13 @@
 &nbsp;&nbsp;&nbsp;[Custom Generic Reactions](https://github.com/petrolpark/Destroy/wiki/Custom-Generic-Reactions)
 ### Changelogs
 It'll Get Beta<br>
-&nbsp;&nbsp;&nbsp;[0.0.1](https://github.com/petrolpark/Destroy/wiki/0.1)<br>
-&nbsp;&nbsp;&nbsp;[0.0.2](https://github.com/petrolpark/Destroy/wiki/0.2)<br>
-&nbsp;&nbsp;&nbsp;[0.0.3](https://github.com/petrolpark/Destroy/wiki/0.3)<br>
-&nbsp;&nbsp;&nbsp;[0.0.4](https://github.com/petrolpark/Destroy/wiki/0.4)<br>
-&nbsp;&nbsp;&nbsp;[0.0.5](https://github.com/petrolpark/Destroy/wiki/0.5)<br>
-&nbsp;&nbsp;&nbsp;[0.0.6](https://github.com/petrolpark/Destroy/wiki/0.6)<br>
-&nbsp;&nbsp;&nbsp;[0.0.7](https://github.com/petrolpark/Destroy/wiki/0.7)<br>
-&nbsp;&nbsp;&nbsp;[0.0.8](https://github.com/petrolpark/Destroy/wiki/0.8)<br>
+&nbsp;&nbsp;&nbsp;[0.0.1](https://github.com/petrolpark/Destroy/wiki/0.0.1)<br>
+&nbsp;&nbsp;&nbsp;[0.0.2](https://github.com/petrolpark/Destroy/wiki/0.0.2)<br>
+&nbsp;&nbsp;&nbsp;[0.0.3](https://github.com/petrolpark/Destroy/wiki/0.0.3)<br>
+&nbsp;&nbsp;&nbsp;[0.0.4](https://github.com/petrolpark/Destroy/wiki/0.0.4)<br>
+&nbsp;&nbsp;&nbsp;[0.0.5](https://github.com/petrolpark/Destroy/wiki/0.0.5)<br>
+&nbsp;&nbsp;&nbsp;[0.0.6](https://github.com/petrolpark/Destroy/wiki/0.0.6)<br>
+&nbsp;&nbsp;&nbsp;[0.0.7](https://github.com/petrolpark/Destroy/wiki/0.0.7)<br>
+&nbsp;&nbsp;&nbsp;[0.0.8](https://github.com/petrolpark/Destroy/wiki/0.0.8)<br>
 Beta Still<br>
-&nbsp;&nbsp;&nbsp;[0.1.0](https://github.com/petrolpark/Destroy/wiki/0.1)<br>
+&nbsp;&nbsp;&nbsp;[0.1.0](https://github.com/petrolpark/Destroy/wiki/0.1.0)<br>
