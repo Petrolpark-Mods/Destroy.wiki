@@ -6,7 +6,7 @@
 &nbsp;&nbsp;&nbsp;[Custom Generic Reactions](https://github.com/petrolpark/Destroy/wiki/Custom-Generic-Reactions)
 ### Changelogs
 
-Destroy 0.0: It'll Get Beta<br>
+It'll Get Beta<br>
 
 &nbsp;&nbsp;&nbsp;[0.0.1](https://github.com/petrolpark/Destroy/wiki/0.0.1)<br>
 &nbsp;&nbsp;&nbsp;[0.0.2](https://github.com/petrolpark/Destroy/wiki/0.0.2)<br>
@@ -17,6 +17,6 @@ Destroy 0.0: It'll Get Beta<br>
 &nbsp;&nbsp;&nbsp;[0.0.7](https://github.com/petrolpark/Destroy/wiki/0.0.7)<br>
 &nbsp;&nbsp;&nbsp;[0.0.8](https://github.com/petrolpark/Destroy/wiki/0.0.8)<br>
 
-Destroy 0.1: Beta Still<br>
+Beta Still<br>
 
 &nbsp;&nbsp;&nbsp;[0.1.0](https://github.com/petrolpark/Destroy/wiki/0.1.0)<br>
