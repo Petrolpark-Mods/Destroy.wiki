@@ -1,4 +1,4 @@
-**The information on this page will become irrelevant in an upcoming update due to an rewrite of the chemistry API**
+## The information on this page will become irrelevant in an upcoming update due to an rewrite of the chemistry API!
 
 The Fairly Restrictive Overcumbersome Way to Notate Species, adapted from [SMILES](https://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system), is my way of representing Molecules in String format. It is used primarily to:
 * Compare structures, e.g. if a species with the structure `destroy:linear:CC(=O)C` is generated from a reaction, it is useful for the Mod to be able to identify this as Acetone.
