@@ -1,3 +1,5 @@
+## The information on this page will become irrelevant in an upcoming update due to an rewrite of the chemistry API!
+
 This whole thing is going to be pretty chemistry-intensive. To understand more about this subject area I recommend such platforms as a college education.
 
 Most Reactions in Destroy are 'hard-coded' - the reactants and products are unambiguous, certain ("*specific*") species, for example:
