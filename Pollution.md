@@ -1,3 +1,5 @@
+**This page has been deprecated by the addition of Ponders about Pollution in Destroy 1.0!**
+
 By releasing chemicals into the air (through open-ended Fluid Pipes or by destroying Fluid-containing Blocks), different levels of Pollution in the world increase. These are the effects of Pollution increasing. They all scale with how polluted the world is.
 
 ### Smog
