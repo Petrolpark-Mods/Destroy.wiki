@@ -19,4 +19,4 @@ It'll Get Beta<br>
 
 Beta Still<br>
 
-&nbsp;&nbsp;&nbsp;[0.1.0](https://github.com/petrolpark/Destroy/wiki/0.1.0-snapshot-1)<br>
+&nbsp;&nbsp;&nbsp;[0.1.0-snapshot-1](https://github.com/petrolpark/Destroy/wiki/0.1.0-snapshot-1)<br>
