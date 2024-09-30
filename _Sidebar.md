@@ -25,3 +25,4 @@ Beta Still<br>
 &nbsp;&nbsp;&nbsp;[0.1.0-snapshot-4](https://github.com/petrolpark/Destroy/wiki/0.1.0%E2%80%90snapshot%E2%80%904)<br>
 &nbsp;&nbsp;&nbsp;[0.1.0-snapshot-5](https://github.com/petrolpark/Destroy/wiki/0.1.0%E2%80%90snapshot%E2%80%905)<br>
 &nbsp;&nbsp;&nbsp;[0.1.0-snapshot-6](https://github.com/petrolpark/Destroy/wiki/0.1.0%E2%80%90snapshot%E2%80%906)<br>
+&nbsp;&nbsp;&nbsp;[0.1.0-snapshot-7](https://github.com/petrolpark/Destroy/wiki/0.1.0%E2%80%90snapshot%E2%80%907)<br>
