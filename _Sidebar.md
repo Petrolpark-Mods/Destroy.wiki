@@ -16,7 +16,6 @@ It'll Get Beta<br>
 &nbsp;&nbsp;&nbsp;[0.0.6](https://github.com/petrolpark/Destroy/wiki/0.0.6)<br>
 &nbsp;&nbsp;&nbsp;[0.0.7](https://github.com/petrolpark/Destroy/wiki/0.0.7)<br>
 &nbsp;&nbsp;&nbsp;[0.0.8](https://github.com/petrolpark/Destroy/wiki/0.0.8)<br>
-&nbsp;&nbsp;&nbsp;[0.0.9](https://github.com/petrolpark/Destroy/wiki/0.0.9)<br>
 
 Beta Still<br>
 
@@ -28,3 +27,4 @@ Beta Still<br>
 &nbsp;&nbsp;&nbsp;[0.1.0-snapshot-6](https://github.com/petrolpark/Destroy/wiki/0.1.0%E2%80%90snapshot%E2%80%906)<br>
 &nbsp;&nbsp;&nbsp;[0.1.0-snapshot-7](https://github.com/petrolpark/Destroy/wiki/0.1.0%E2%80%90snapshot%E2%80%907)<br>
 &nbsp;&nbsp;&nbsp;[0.1.0-snapshot-8](https://github.com/petrolpark/Destroy/wiki/0.1.0%E2%80%90snapshot%E2%80%908)<br>
+&nbsp;&nbsp;&nbsp;[0.1.0-snapshot-9](https://github.com/petrolpark/Destroy/wiki/0.1.0%E2%80%90snapshot%E2%80%909)<br>
