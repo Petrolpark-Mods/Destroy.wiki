@@ -38,4 +38,3 @@ Beta Still<br>
 &nbsp;&nbsp;&nbsp;[0.1.0](https://github.com/petrolpark/Destroy/wiki/0.1.0)<br>
 &nbsp;&nbsp;&nbsp;[0.1.1](https://github.com/petrolpark/Destroy/wiki/0.1.1)<br>
 &nbsp;&nbsp;&nbsp;[0.1.2](https://github.com/petrolpark/Destroy/wiki/0.1.2)<br>
-&nbsp;&nbsp;&nbsp;[0.1.3](https://github.com/petrolpark/Destroy/wiki/0.1.3)<br>
